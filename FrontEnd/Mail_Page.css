@@ -1,0 +1,84 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    background-color: bisque;
+    text-align: center;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+/* body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+.showing_msg{
+    height: 80vh;
+    width: 80vw;
+    background-color: white;
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 10px;
+     overflow-y: auto;
+    /* margin-top: 5vh; */
+}
+.message{
+    width: 24%;
+    padding: 10px;
+    margin: 17px 17px;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+#message{
+    width: 24%;
+    padding: 10px;
+    margin: 17px 17px;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+.your_msg{
+    background-color: lightblue;
+    float: right;
+    clear: both;
+     width: fit-content;
+}
+#your_msg{
+    background-color: lightblue;
+    float: right;
+
+}
+.opt_msg{
+    background-color: lightblue;
+    float: left;
+    clear: both;
+     width: fit-content;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: lightcoral;
+    cursor: pointer;
+}
+input{
+    width: 700px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: left;
+}
+.controller_box{
+    width: 80vw;
+    background-color: white;
+    margin: 5px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+}
